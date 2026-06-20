@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#0A192F"/>
+
+  <!-- Mane — golden triangles radiating outward (low-poly crown) -->
+  <polygon points="256,60 220,140 256,120" fill="#FFD700"/>
+  <polygon points="256,60 292,140 256,120" fill="#E6C200"/>
+  <polygon points="190,80 200,165 240,140" fill="#FFD700"/>
+  <polygon points="322,80 312,165 272,140" fill="#E6C200"/>
+  <polygon points="140,120 185,190 200,155" fill="#FFD700"/>
+  <polygon points="372,120 327,190 312,155" fill="#E6C200"/>
+  <polygon points="100,180 165,230 175,195" fill="#FFD700"/>
+  <polygon points="412,180 347,230 337,195" fill="#E6C200"/>
+  <polygon points="80,255 155,265 155,240" fill="#FFD700"/>
+  <polygon points="432,255 357,265 357,240" fill="#E6C200"/>
+  <polygon points="100,330 168,300 160,330" fill="#FFD700"/>
+  <polygon points="412,330 344,300 352,330" fill="#E6C200"/>
+
+  <!-- Face base — dark navy polygon -->
+  <polygon points="256,130 340,175 370,270 340,360 256,400 172,360 142,270 172,175" fill="#0A192F"/>
+
+  <!-- Face middle facets -->
+  <polygon points="256,130 300,175 256,170" fill="#0F2340"/>
+  <polygon points="256,130 212,175 256,170" fill="#152844"/>
+
+  <!-- Cheek facets -->
+  <polygon points="172,175 200,240 172,270" fill="#0F2340"/>
+  <polygon points="340,175 312,240 340,270" fill="#152844"/>
+
+  <!-- Forehead facets -->
+  <polygon points="256,170 300,175 270,210" fill="#0F2340"/>
+  <polygon points="256,170 212,175 242,210" fill="#0A192F"/>
+
+  <!-- Eyes — cream colored -->
+  <ellipse cx="222" cy="230" rx="22" ry="18" fill="#F8F3F0"/>
+  <ellipse cx="290" cy="230" rx="22" ry="18" fill="#F8F3F0"/>
+  <!-- Pupils -->
+  <ellipse cx="224" cy="232" rx="12" ry="13" fill="#1A3055"/>
+  <ellipse cx="292" cy="232" rx="12" ry="13" fill="#1A3055"/>
+  <!-- Eye shine -->
+  <circle cx="229" cy="226" r="4" fill="#F8F3F0"/>
+  <circle cx="297" cy="226" r="4" fill="#F8F3F0"/>
+
+  <!-- Nose bridge facet -->
+  <polygon points="242,210 270,210 256,255" fill="#152844"/>
+
+  <!-- Nose -->
+  <ellipse cx="256" cy="275" rx="28" ry="18" fill="#1C3358"/>
+  <ellipse cx="256" cy="278" rx="20" ry="12" fill="#0F2340"/>
+
+  <!-- Muzzle facets -->
+  <polygon points="220,290 256,275 256,320 220,315" fill="#152844"/>
+  <polygon points="292,290 256,275 256,320 292,315" fill="#1C3358"/>
+
+  <!-- Mouth -->
+  <path d="M238,310 Q256,330 274,310" stroke="#FFD700" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Chin facet -->
+  <polygon points="220,315 256,320 256,360 220,345" fill="#0F2340"/>
+  <polygon points="292,315 256,320 256,360 292,345" fill="#152844"/>
+
+  <!-- Bottom mane triangles -->
+  <polygon points="172,360 200,400 256,400" fill="#FFD700"/>
+  <polygon points="340,360 312,400 256,400" fill="#E6C200"/>
+
+  <!-- Ear tufts (small golden triangles at top) -->
+  <polygon points="195,148 210,120 225,155" fill="#FFD700"/>
+  <polygon points="317,148 302,120 287,155" fill="#FFD700"/>
+
+  <!-- LIEV text at bottom -->
+  <text x="256" y="468" font-family="Arial, sans-serif" font-size="52" font-weight="bold"
+    text-anchor="middle" fill="#FFD700" letter-spacing="8">LIEV</text>
+</svg>

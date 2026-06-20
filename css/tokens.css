@@ -1,0 +1,74 @@
+:root {
+  /* Background */
+  --bg-main: #0A192F;
+  --bg-card: #0F2340;
+  --bg-border: #1C3358;
+
+  /* Accent */
+  --gold: #FFD700;
+  --amber: #FAC775;
+  --blue-info: #378ADD;
+  --blue-light: #85B7EB;
+  --green: #97C459;
+  --green-light: #C0DD97;
+  --red: #F09595;
+
+  /* Text */
+  --text-primary: #E8EFF8;
+  --text-secondary: #8A9BB5;
+  --text-muted: #C7D2E3;
+
+  /* Light mode */
+  --bg-main-light: #F8F3F0;
+  --bg-card-light: #FFFFFF;
+  --bg-border-light: #DDD5CF;
+  --text-primary-light: #0A192F;
+  --text-secondary-light: #5A6A80;
+
+  /* Typography */
+  --font: 'Inter', system-ui, sans-serif;
+  --size-hero: clamp(2.5rem, 8vw, 4rem);
+  --size-xl: 1.5rem;
+  --size-lg: 1.125rem;
+  --size-md: 1rem;
+  --size-sm: 0.875rem;
+  --size-xs: 0.75rem;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 100px;
+
+  /* Nav */
+  --nav-height: 68px;
+
+  /* Progress bar */
+  --progress-height: 14px;
+
+  /* Transitions */
+  --transition: 200ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Shadows */
+  --shadow-card: 0 2px 12px rgba(0,0,0,0.3);
+  --shadow-elevated: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+[data-theme="light"] {
+  --bg-main: var(--bg-main-light);
+  --bg-card: var(--bg-card-light);
+  --bg-border: var(--bg-border-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-muted: #7A8A9A;
+  --shadow-card: 0 2px 12px rgba(0,0,0,0.08);
+  --shadow-elevated: 0 8px 32px rgba(0,0,0,0.12);
+}

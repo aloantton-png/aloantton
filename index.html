@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0A192F">
+  <meta name="description" content="LIEV — Tu asesor financiero personal. Claridad brutal + calidez humana.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="LIEV">
+
+  <title>LIEV</title>
+
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/animations.css">
+
+  <!-- External libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js" defer></script>
+  <!-- Google Identity Services (stub — activate after configuring CLIENT_ID) -->
+  <!-- <script src="https://accounts.google.com/gsi/client" async defer></script> -->
+</head>
+<body>
+
+  <!-- Splash screen -->
+  <div id="splash">
+    <svg width="96" height="96" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="256" cy="256" r="256" fill="#0A192F"/>
+      <polygon points="256,60 220,140 256,120" fill="#FFD700"/>
+      <polygon points="256,60 292,140 256,120" fill="#E6C200"/>
+      <polygon points="190,80 200,165 240,140" fill="#FFD700"/>
+      <polygon points="322,80 312,165 272,140" fill="#E6C200"/>
+      <polygon points="140,120 185,190 200,155" fill="#FFD700"/>
+      <polygon points="372,120 327,190 312,155" fill="#E6C200"/>
+      <polygon points="100,180 165,230 175,195" fill="#FFD700"/>
+      <polygon points="412,180 347,230 337,195" fill="#E6C200"/>
+      <polygon points="80,255 155,265 155,240" fill="#FFD700"/>
+      <polygon points="432,255 357,265 357,240" fill="#E6C200"/>
+      <polygon points="100,330 168,300 160,330" fill="#FFD700"/>
+      <polygon points="412,330 344,300 352,330" fill="#E6C200"/>
+      <polygon points="256,130 340,175 370,270 340,360 256,400 172,360 142,270 172,175" fill="#0A192F"/>
+      <polygon points="256,130 300,175 256,170" fill="#0F2340"/>
+      <polygon points="256,130 212,175 256,170" fill="#152844"/>
+      <polygon points="172,175 200,240 172,270" fill="#0F2340"/>
+      <polygon points="340,175 312,240 340,270" fill="#152844"/>
+      <ellipse cx="222" cy="230" rx="22" ry="18" fill="#F8F3F0"/>
+      <ellipse cx="290" cy="230" rx="22" ry="18" fill="#F8F3F0"/>
+      <ellipse cx="224" cy="232" rx="12" ry="13" fill="#1A3055"/>
+      <ellipse cx="292" cy="232" rx="12" ry="13" fill="#1A3055"/>
+      <circle cx="229" cy="226" r="4" fill="#F8F3F0"/>
+      <circle cx="297" cy="226" r="4" fill="#F8F3F0"/>
+      <polygon points="242,210 270,210 256,255" fill="#152844"/>
+      <ellipse cx="256" cy="275" rx="28" ry="18" fill="#1C3358"/>
+      <ellipse cx="256" cy="278" rx="20" ry="12" fill="#0F2340"/>
+      <path d="M238,310 Q256,330 274,310" stroke="#FFD700" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <polygon points="195,148 210,120 225,155" fill="#FFD700"/>
+      <polygon points="317,148 302,120 287,155" fill="#FFD700"/>
+      <text x="256" y="468" font-family="Arial,sans-serif" font-size="52" font-weight="bold"
+        text-anchor="middle" fill="#FFD700" letter-spacing="8">LIEV</text>
+    </svg>
+    <div class="splash-title">LIEV</div>
+    <div class="splash-sub">Tu dinero. Tus reglas. Tu libertad.</div>
+    <div class="spinner"></div>
+  </div>
+
+  <!-- App shell -->
+  <div id="app">
+    <!-- Main screen content -->
+    <main id="screen" role="main" aria-live="polite"></main>
+
+    <!-- Bottom navigation -->
+    <nav class="bottom-nav" role="navigation" aria-label="Navegación principal">
+      <button class="nav-item active" data-route="dashboard" aria-label="Dashboard">
+        <span class="nav-icon">🏠</span>
+        <span>Inicio</span>
+      </button>
+      <button class="nav-item" data-route="movements" aria-label="Movimientos">
+        <span class="nav-icon">↕️</span>
+        <span>Movimientos</span>
+      </button>
+      <button class="nav-item" data-route="calendar" aria-label="Calendario">
+        <span class="nav-icon">📅</span>
+        <span>Calendario</span>
+      </button>
+      <button class="nav-item" data-route="goals" aria-label="Metas">
+        <span class="nav-icon">🎯</span>
+        <span>Metas</span>
+      </button>
+      <button class="nav-item" data-route="analysis" aria-label="Análisis">
+        <span class="nav-icon">📊</span>
+        <span>Análisis</span>
+      </button>
+      <button class="nav-item locked" data-route="liev" aria-label="LIEV IA — Próximamente">
+        <span class="nav-icon">🦁</span>
+        <span>LIEV IA</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Particles canvas (for celebrations) -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- App entry point (ES modules) -->
+  <script type="module" src="/js/app.js"></script>
+
+  <!-- Deep link handler: ?screen=X -->
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(location.search);
+      const screen = params.get('screen');
+      if (screen) {
+        // Wait for app.js to boot, then navigate
+        setTimeout(() => {
+          if (window.__lievNavigate) window.__lievNavigate(screen);
+        }, 1200);
+      }
+    });
+  </script>
+
+</body>
+</html>

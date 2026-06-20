@@ -1,0 +1,156 @@
+/* ── CELEBRATION PARTICLES ── */
+.particle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 500;
+  border-radius: 50%;
+  animation: particleFall linear forwards;
+}
+@keyframes particleFall {
+  0%   { opacity: 1; transform: translateY(0) rotate(0deg); }
+  100% { opacity: 0; transform: translateY(200px) rotate(720deg); }
+}
+
+.particle-up {
+  animation: particleRise linear forwards;
+}
+@keyframes particleRise {
+  0%   { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-180px) scale(0.3); }
+}
+
+/* ── MONEY FLOAT ── */
+.money-float {
+  position: fixed;
+  pointer-events: none;
+  z-index: 501;
+  font-size: var(--size-md);
+  font-weight: 700;
+  color: var(--green);
+  animation: moneyFloat 1.4s cubic-bezier(.17,.67,.35,1) forwards;
+}
+@keyframes moneyFloat {
+  0%   { opacity: 1; transform: translateY(0) scale(1); }
+  40%  { transform: translateY(-30px) scale(1.15); }
+  100% { opacity: 0; transform: translateY(-60px) scale(0.9); }
+}
+
+/* ── CARD ELEVATION ── */
+.card-elevate {
+  animation: cardElevate 600ms cubic-bezier(.34,1.56,.64,1) forwards;
+}
+@keyframes cardElevate {
+  0%   { transform: translateY(0); box-shadow: var(--shadow-card); }
+  40%  { transform: translateY(-12px); box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
+  100% { transform: translateY(0); box-shadow: var(--shadow-card); }
+}
+
+/* ── CHAIN BREAK ICON ── */
+.chain-break {
+  display: inline-block;
+  animation: chainBreak 600ms ease forwards;
+}
+@keyframes chainBreak {
+  0%   { transform: scale(1) rotate(0deg); }
+  30%  { transform: scale(1.4) rotate(-10deg); }
+  60%  { transform: scale(1.2) rotate(5deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+/* ── PROGRESS FILL CELEBRATION ── */
+.progress-celebrate {
+  animation: progressPulse 800ms ease;
+}
+@keyframes progressPulse {
+  0%   { filter: brightness(1); }
+  50%  { filter: brightness(1.5) saturate(1.4); }
+  100% { filter: brightness(1); }
+}
+
+/* ── FLAME FLICKER ── */
+.flame-flicker {
+  display: inline-block;
+  animation: flameFlic 400ms ease infinite alternate;
+}
+@keyframes flameFlic {
+  from { transform: scaleY(1) rotate(-3deg); }
+  to   { transform: scaleY(1.12) rotate(3deg); filter: brightness(1.3); }
+}
+
+/* ── STREAK BADGE APPEAR ── */
+.streak-appear {
+  animation: streakIn 500ms cubic-bezier(.34,1.56,.64,1) forwards;
+}
+@keyframes streakIn {
+  from { opacity: 0; transform: scale(0.5) translateY(10px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* ── SCREEN TRANSITION ── */
+.screen-enter {
+  animation: screenIn 250ms ease forwards;
+}
+@keyframes screenIn {
+  from { opacity: 0; transform: translateX(18px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ── COUNTER ROLL ── */
+.counter-roll {
+  display: inline-block;
+  animation: counterRoll 1s cubic-bezier(.17,.67,.35,1) forwards;
+}
+@keyframes counterRoll {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── PULSE DOT ── */
+.pulse {
+  animation: pulse 2s ease infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ── SHAKE (error) ── */
+.shake {
+  animation: shake 400ms ease;
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+
+/* ── GOAL UNLOCK ── */
+.goal-unlock {
+  animation: goalUnlock 700ms cubic-bezier(.34,1.56,.64,1) forwards;
+}
+@keyframes goalUnlock {
+  0%   { opacity: 0; transform: scale(0.7); }
+  60%  { transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* ── SPINNER ── */
+.spinner {
+  width: 24px; height: 24px;
+  border: 2px solid var(--bg-border);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin 700ms linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── LIEV INDEX NUMBER ── */
+.index-count-up {
+  animation: countUp 1.2s cubic-bezier(.17,.67,.35,1) forwards;
+}
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px) scale(0.9); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
